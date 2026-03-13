@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>The Holy Qur'an</title>
+
+<style>
+
+body{
+font-family: Arial, sans-serif;
+background:#547067;
+margin:0;
+text-align:center;
+color:#EBE2D3;
+}
+
+/* HEADER */
+
+header{
+padding:60px 20px;
+}
+
+.title{
+font-size:32px;
+font-weight:bold;
+margin-bottom:10px;
+}
+
+.arabic{
+font-size:42px;
+direction:rtl;
+margin-bottom:15px;
+}
+
+p{
+font-size:18px;
+margin-bottom:30px;
+}
+
+/* BUTTONS */
+
+button{
+padding:15px 30px;
+margin:10px;
+font-size:18px;
+border:none;
+border-radius:12px;
+background:#0E4732;
+color:#EBE2D3;
+cursor:pointer;
+transition:0.3s;
+}
+
+button:hover{
+background:#84BDA9;
+color:#0E4732;
+}
+
+/* AUDIO SECTION */
+
+#audioSection{
+display:none;
+padding:40px 20px;
+}
+
+#audioSection h2{
+margin-bottom:30px;
+}
+
+/* SURAH CARDS */
+
+.surah{
+background:#0E4732;
+margin:15px auto;
+padding:20px;
+width:320px;
+border-radius:12px;
+box-shadow:0 5px 15px rgba(0,0,0,0.3);
+}
+
+.surah h3{
+margin-bottom:10px;
+}
+
+audio{
+width:100%;
+}
+
+</style>
+</head>
+
+<body>
+
+<header>
+
+<div class="arabic">
+بِسْمِ اللَّهِ الرَّحْمَٰنِ الرَّحِيمِ
+</div>
+
+<div class="title">
+القرآن الكريم
+</div>
+
+<p>Read and Listen to the Qur'an</p>
+
+<button onclick="window.open('https://theholyquran.atoms.world','_blank')">
+📖 Read Qur'an
+</button>
+
+<button onclick="showAudio()">
+🎧 Listen to Qur'an
+</button>
+
+</header>
+
+
+<div id="audioSection">
+
+<h2>Qur'an Audio – Mishary Alafasy</h2>
+
+<div class="surah">
+<h3>Surah Al-Fatiha سورة الفاتحة</h3>
+<audio controls>
+<source src="https://download.quranicaudio.com/quran/mishaari_raashid_al_3afaasee/001.mp3">
+</audio>
+</div>
+
+<div class="surah">
+<h3>Surah Al-Baqara</h3>
+<audio controls>
+<source src="https://download.quranicaudio.com/quran/mishaari_raashid_al_3afaasee/002.mp3">
+</audio>
+</div>
+
+<div class="surah">
+<h3>Surah Āl-ʿImrān</h3>
+<audio controls>
+<source src="https://download.quranicaudio.com/quran/mishaari_raashid_al_3afaasee/003.mp3">
+</audio>
+</div>
+
+<div class="surah">
+<h3>Surah An-Nisā</h3>
+<audio controls>
+<source src="https://download.quranicaudio.com/quran/mishaari_raashid_al_3afaasee/004.mp3">
+</audio>
+</div>
+
+<div class="surah">
+<h3>Surah Al-Māʾidah</h3>
+<audio controls>
+<source src="https://download.quranicaudio.com/quran/mishaari_raashid_al_3afaasee/005.mp3">
+</audio>
+</div>
+
+<div class="surah">
+<h3>Surah Al-Anʿām</h3>
+<audio controls>
+<source src="https://download.quranicaudio.com/quran/mishaari_raashid_al_3afaasee/006.mp3">
+</audio>
+</div>
+
+<div class="surah">
+<h3>Surah Al-Aʿrāf</h3>
+<audio controls>
+<source src="https://download.quranicaudio.com/quran/mishaari_raashid_al_3afaasee/007.mp3">
+</audio>
+</div>
+
+<div class="surah">
+<h3>Surah Al-Anfāl</h3>
+<audio controls>
+<source src="https://download.quranicaudio.com/quran/mishaari_raashid_al_3afaasee/008.mp3">
+</audio>
+</div>
+
+<div class="surah">
+<h3>Surah At-Tawbah</h3>
+<audio controls>
+<source src="https://download.quranicaudio.com/quran/mishaari_raashid_al_3afaasee/009.mp3">
+</audio>
+</div>
+
+<div class="surah">
+<h3>Surah Yūnus</h3>
+<audio controls>
+<source src="https://download.quranicaudio.com/quran/mishaari_raashid_al_3afaasee/010.mp3">
+</audio>
+</div>
+
+<div class="surah">
+<h3>Surah Al-Kahf</h3>
+<audio controls>
+<source src="https://download.quranicaudio.com/quran/mishaari_raashid_al_3afaasee/018.mp3">
+</audio>
+</div>
+
+<div class="surah">
+<h3>Surah Ya-Sin</h3>
+<audio controls>
+<source src="https://download.quranicaudio.com/quran/mishaari_raashid_al_3afaasee/036.mp3">
+</audio>
+</div>
+
+<div class="surah">
+<h3>Surah Ar-Rahman</h3>
+<audio controls>
+<source src="https://download.quranicaudio.com/quran/mishaari_raashid_al_3afaasee/055.mp3">
+</audio>
+</div>
+
+<div class="surah">
+<h3>Surah Al-Waqi'ah</h3>
+<audio controls>
+<source src="https://download.quranicaudio.com/quran/mishaari_raashid_al_3afaasee/056.mp3">
+</audio>
+</div>
+
+<div class="surah">
+<h3>Surah Al-Mulk</h3>
+<audio controls>
+<source src="https://download.quranicaudio.com/quran/mishaari_raashid_al_3afaasee/067.mp3">
+</audio>
+</div>
+
+<div class="surah">
+<h3>Surah Al-Ikhlas</h3>
+<audio controls>
+<source src="https://download.quranicaudio.com/quran/mishaari_raashid_al_3afaasee/112.mp3">
+</audio>
+</div>
+
+<div class="surah">
+<h3>Surah Al-Falaq</h3>
+<audio controls>
+<source src="https://download.quranicaudio.com/quran/mishaari_raashid_al_3afaasee/113.mp3">
+</audio>
+</div>
+
+<div class="surah">
+<h3>Surah An-Nas</h3>
+<audio controls>
+<source src="https://download.quranicaudio.com/quran/mishaari_raashid_al_3afaasee/114.mp3">
+</audio>
+</div>
+
+</div>
+
+
+<script>
+
+function showAudio(){
+document.getElementById("audioSection").style.display="block";
+window.scrollTo({
+top:document.getElementById("audioSection").offsetTop,
+behavior:"smooth"
+});
+}
+
+</script>
+
+</body>
+</html>
